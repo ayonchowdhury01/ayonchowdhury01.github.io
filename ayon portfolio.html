@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ayon Chowdhury — Personnel File</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+<div class="progress-rail"><div class="progress-fill" id="progressFill"></div></div>
+
+<!-- ============ NAV ============ -->
+<header class="topbar">
+  <div class="topbar__mark">
+    <span class="topbar__ring"></span>
+    <span class="topbar__initials">AC</span>
+  </div>
+  <div class="topbar__wordmark">
+    <span class="topbar__title">CHOWDHURY&nbsp;INDUSTRIES</span>
+    <span class="topbar__sub">Personnel Records Division</span>
+  </div>
+  <nav class="topbar__nav">
+    <a href="#file">Dossier</a>
+    <a href="#timeline">Service Record</a>
+    <a href="#projects">Field Work</a>
+    <a href="#access">Access Log</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>GTM CLEARANCE — LEVEL 3</span><span class="marquee__dot">◆</span>
+    <span>ENGINEERING CLEARANCE — LEVEL 3</span><span class="marquee__dot">◆</span>
+    <span>BHUBANESWAR DIVISION</span><span class="marquee__dot">◆</span>
+    <span>FILE NO. 034-AC</span><span class="marquee__dot">◆</span>
+    <span>GTM CLEARANCE — LEVEL 3</span><span class="marquee__dot">◆</span>
+    <span>ENGINEERING CLEARANCE — LEVEL 3</span><span class="marquee__dot">◆</span>
+    <span>BHUBANESWAR DIVISION</span><span class="marquee__dot">◆</span>
+    <span>FILE NO. 034-AC</span><span class="marquee__dot">◆</span>
+  </div>
+</div>
+
+<!-- ============ HERO / BADGE ============ -->
+<section class="hero" id="file">
+  <div class="hero__intro">
+    <p class="eyebrow"><span class="eyebrow__num">00</span> Restricted Personnel File — No. 034-AC</p>
+    <h1 class="hero__title" id="heroTitle" data-split>Ayon<br>Chowdhury</h1>
+    <p class="hero__desc">Computer Science undergraduate operating under two clearances at once —
+      one in <strong>Go-To-Market &amp; Business Development</strong>, one in
+      <strong>Full-Stack Engineering</strong>. Flip the badge to switch files.</p>
+    <div class="hero__meta">
+      <div><span>Base of Operations</span><strong>Bhubaneswar, India</strong></div>
+      <div><span>Status</span><strong>Active — B.Tech CSE, KIIT (2023–2027)</strong></div>
+    </div>
+    <a class="btn" href="#access" data-magnetic>View Access Log ↓</a>
+  </div>
+
+  <div class="hero__badge" id="badgeWrap">
+    <div class="lanyard"></div>
+    <div class="badge" id="badge" tabindex="0" role="button" aria-pressed="false" aria-label="Flip clearance badge">
+      <div class="badge__inner">
+
+        <!-- FRONT: GTM -->
+        <div class="badge__face badge__face--front badge--gtm">
+          <div class="badge__clip"></div>
+          <div class="badge__header">
+            <span class="badge__corp">CHOWDHURY IND.</span>
+            <span class="badge__dept">GTM &amp; GROWTH DIV.</span>
+          </div>
+          <div class="badge__photo">
+            <img src="assets/profile.png" alt="Ayon Chowdhury">
+            <span class="badge__hologram"></span>
+          </div>
+          <h2 class="badge__name">AYON CHOWDHURY</h2>
+          <p class="badge__role">GTM Growth Executive Trainee</p>
+          <div class="badge__row">
+            <span class="badge__label">Clearance</span>
+            <span class="badge__stamp badge__stamp--gtm">LEVEL 3 — GROWTH</span>
+          </div>
+          <div class="badge__row">
+            <span class="badge__label">ID No.</span>
+            <span class="mono">AC-GTM-2026</span>
+          </div>
+          <div class="badge__barcode"></div>
+          <span class="badge__flip-hint">tap to flip ⟳</span>
+        </div>
+
+        <!-- BACK: DEV -->
+        <div class="badge__face badge__face--back badge--dev">
+          <div class="badge__clip"></div>
+          <div class="badge__header">
+            <span class="badge__corp">CHOWDHURY IND.</span>
+            <span class="badge__dept">R&amp;D — SOFTWARE DIV.</span>
+          </div>
+          <div class="badge__photo">
+            <img src="assets/profile.png" alt="Ayon Chowdhury">
+            <span class="badge__hologram"></span>
+          </div>
+          <h2 class="badge__name">AYON CHOWDHURY</h2>
+          <p class="badge__role">Full-Stack Developer — React / Node</p>
+          <div class="badge__row">
+            <span class="badge__label">Clearance</span>
+            <span class="badge__stamp badge__stamp--dev">LEVEL 3 — ENGINEERING</span>
+          </div>
+          <div class="badge__row">
+            <span class="badge__label">ID No.</span>
+            <span class="mono">AC-DEV-2026</span>
+          </div>
+          <div class="badge__barcode"></div>
+          <span class="badge__flip-hint">tap to flip ⟳</span>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICE RECORD / TIMELINE ============ -->
+<section class="section" id="timeline">
+  <div class="section__head">
+    <p class="eyebrow"><span class="eyebrow__num">01</span> Service Record</p>
+    <h2>Field Assignments</h2>
+  </div>
+
+  <div class="record">
+
+    <div class="record__item">
+      <div class="record__stamp">ACTIVE</div>
+      <div class="record__body">
+        <div class="record__top">
+          <h3>GTM Growth Executive Trainee</h3>
+          <span class="mono">Aug 2026 — Present</span>
+        </div>
+        <p class="record__org">AntBox · Bhubaneswar</p>
+        <p>Driving outbound client engagement and pipeline development — prospecting and qualifying leads through structured outreach and follow-up cadences.</p>
+      </div>
+    </div>
+
+    <div class="record__item">
+      <div class="record__stamp">ACTIVE</div>
+      <div class="record__body">
+        <div class="record__top">
+          <h3>Marketing Specialist</h3>
+          <span class="mono">Jul 2026 — Present</span>
+        </div>
+        <p class="record__org">Korean Space Oran (KSO) · Remote, Algeria-based audience</p>
+        <p>Running outbound marketing initiatives for an international audience — cross-market communication and campaign execution.</p>
+      </div>
+    </div>
+
+    <div class="record__item">
+      <div class="record__stamp">CLOSED</div>
+      <div class="record__body">
+        <div class="record__top">
+          <h3>Graphic Designer / Marketing Operations</h3>
+          <span class="mono">Jun 2026 — Jul 2026</span>
+        </div>
+        <p class="record__org">Rigel Foundation</p>
+        <p>Created marketing collateral and digital campaign content using Figma and Canva to drive engagement and brand visibility.</p>
+      </div>
+    </div>
+
+    <div class="record__item">
+      <div class="record__stamp">ACTIVE</div>
+      <div class="record__body">
+        <div class="record__top">
+          <h3>Interface Specialist — UI/UX Design</h3>
+          <span class="mono">Jul 2025 — Present</span>
+        </div>
+        <p class="record__org">Cognifyz Technologies</p>
+        <p>Diagnosed usability friction through iterative user testing and API-level debugging, translating findings into interface and integration fixes.</p>
+      </div>
+    </div>
+
+    <div class="record__item">
+      <div class="record__stamp">ONGOING</div>
+      <div class="record__body">
+        <div class="record__top">
+          <h3>Cultural Representative</h3>
+          <span class="mono">Dec 2024 — Present</span>
+        </div>
+        <p class="record__org">KIIT International Students Society</p>
+        <p>Representing Bangladesh within a community of students from 70+ countries — coordinating cultural events and cross-border relationship-building.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ PROJECTS / FIELD WORK ============ -->
+<section class="section section--dark" id="projects">
+  <div class="section__head">
+    <p class="eyebrow eyebrow--light"><span class="eyebrow__num">02</span> Field Work</p>
+    <h2 class="light">Recovered Case Files</h2>
+  </div>
+
+  <div class="dossiers">
+
+    <article class="dossier" data-magnetic data-tilt>
+      <div class="dossier__tab">CASE 01</div>
+      <h3>Full-Stack Web Application</h3>
+      <p class="dossier__stack mono">React · Node.js/Express · REST APIs · SQL</p>
+      <p>End-to-end build in progress: a React front end consuming REST APIs served by a Node.js/Express back end, backed by a relational SQL data layer — handling client-side UI and server-side logic alike.</p>
+      <span class="dossier__status">IN PROGRESS</span>
+    </article>
+
+    <article class="dossier" data-magnetic data-tilt>
+      <div class="dossier__tab">CASE 02</div>
+      <h3>Online Retail Analysis Dashboard</h3>
+      <p class="dossier__stack mono">Tableau</p>
+      <p>A 4-dashboard interactive Tableau suite — Revenue Trend, Top Countries, Top Customers, Global Demand — turning raw transaction data into executive-level KPI insight.</p>
+      <span class="dossier__status">CLOSED — Jul–Sep 2025</span>
+    </article>
+
+    <article class="dossier" data-magnetic data-tilt>
+      <div class="dossier__tab">CASE 03</div>
+      <h3>Ensemble-Based Breast Cancer Detection</h3>
+      <p class="dossier__stack mono">Python · SVM · KNN · XGBoost · CatBoost</p>
+      <p>Co-authored research paper benchmarking classical ML against ensemble models across three datasets. CatBoost topped the field: 97% accuracy, AUC 0.998.</p>
+      <span class="dossier__status">PUBLISHED</span>
+    </article>
+
+    <article class="dossier" data-magnetic data-tilt>
+      <div class="dossier__tab">CASE 04</div>
+      <h3>Urban Cafe — UI/UX Design</h3>
+      <p class="dossier__stack mono">Figma · Canva · Pinterest</p>
+      <p>Full café branding and interface system with a minimal ordering and menu-browsing flow, delivered as high-fidelity mock-ups with an immersive visual identity.</p>
+      <span class="dossier__status">CLOSED</span>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ ACCESS LOG / SKILLS & CERTS ============ -->
+<section class="section" id="access">
+  <div class="section__head">
+    <p class="eyebrow"><span class="eyebrow__num">03</span> Access Log</p>
+    <h2>Clearances &amp; Permissions</h2>
+  </div>
+
+  <div class="permits">
+    <div class="permit">
+      <h3>GTM &amp; Business</h3>
+      <ul class="tags">
+        <li>Outbound Prospecting</li><li>Pipeline Generation</li><li>Client Outreach</li>
+        <li>Business Development</li><li>Marketing Campaigns</li><li>Data Storytelling</li>
+        <li>Stakeholder Communication</li>
+      </ul>
+    </div>
+    <div class="permit">
+      <h3>Technical</h3>
+      <ul class="tags">
+        <li>ReactJS / React Native</li><li>Node.js / Express</li><li>JavaScript (ES6+)</li>
+        <li>SQL</li><li>REST APIs</li><li>Postman / API Testing</li><li>Git</li>
+      </ul>
+    </div>
+    <div class="permit">
+      <h3>Analytics &amp; Design</h3>
+      <ul class="tags">
+        <li>Tableau</li><li>Dashboard Building</li><li>Data Analysis</li>
+        <li>Figma</li><li>Canva</li><li>Usability Testing</li>
+      </ul>
+    </div>
+    <div class="permit">
+      <h3>Languages</h3>
+      <ul class="tags">
+        <li>Bengali — Native</li><li>English — Professional</li><li>Hindi — Professional</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="certs">
+    <h3 class="certs__title">Field Certifications</h3>
+    <div class="certs__grid">
+      <div class="cert"><span class="cert__seal">✓</span><div><strong>ACCT-CPS</strong><span>NIT Rourkela, ANRF · Jan 2026</span></div></div>
+      <div class="cert"><span class="cert__seal">✓</span><div><strong>Ethical Decision Making for Success in Tech</strong><span>University of Colorado Boulder</span></div></div>
+      <div class="cert"><span class="cert__seal">✓</span><div><strong>Business for Good: Corporate Responsibility</strong><span>London Business School</span></div></div>
+      <div class="cert"><span class="cert__seal">✓</span><div><strong>Corporate Governance</strong><span>Coursera</span></div></div>
+      <div class="cert"><span class="cert__seal">✓</span><div><strong>Data Visualisation</strong><span>Tata / Forage · Sep 2025</span></div></div>
+    </div>
+  </div>
+
+  <div class="education">
+    <h3 class="certs__title">Education Record</h3>
+    <div class="edu-row">
+      <span class="mono">Jun 2023 — Aug 2027</span>
+      <p><strong>B.Tech, Computer Science &amp; Engineering</strong> — KIIT, Bhubaneswar</p>
+    </div>
+    <div class="edu-row">
+      <span class="mono">Jun 2019 — Nov 2021</span>
+      <p><strong>Higher Secondary Certificate, Engineering Science</strong> — Chattogram Bandar College</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<footer class="section section--dark contact" id="contact">
+  <div class="section__head">
+    <p class="eyebrow eyebrow--light"><span class="eyebrow__num">04</span> Reach The Desk</p>
+    <h2 class="light">Requesting Further Clearance?</h2>
+    <p class="contact__copy">Reach out directly — both files answer to the same inbox.</p>
+  </div>
+
+  <div class="contact__grid">
+    <a class="contact__card" data-magnetic href="mailto:chowdhuryayon034@gmail.com">
+      <span class="contact__label">Email</span>
+      <span class="contact__value">chowdhuryayon034@gmail.com</span>
+    </a>
+    <a class="contact__card" data-magnetic href="tel:+919668216842">
+      <span class="contact__label">Direct Line</span>
+      <span class="contact__value">+91 96682 16842</span>
+    </a>
+    <a class="contact__card" data-magnetic href="https://www.linkedin.com/in/ayonchowdhury01/" target="_blank" rel="noopener">
+      <span class="contact__label">LinkedIn</span>
+      <span class="contact__value">/in/ayonchowdhury01</span>
+    </a>
+    <a class="contact__card" data-magnetic href="#" target="_blank" rel="noopener">
+      <span class="contact__label">Behance</span>
+      <span class="contact__value">View Portfolio</span>
+    </a>
+  </div>
+
+  <p class="footer__fine mono">FILE NO. 034-AC · CHOWDHURY INDUSTRIES · PERSONNEL RECORDS DIVISION · © 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
